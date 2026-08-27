@@ -1,0 +1,22 @@
+{
+  "name": "securedid-iam-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SecureID IAM authentication and registration journey assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "otplib": "^12.0.1",
+    "qrcode": "^1.5.4"
+  }
+}
